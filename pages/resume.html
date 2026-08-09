@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>resume</title>
+  <link rel="stylesheet" href="../styling/resume.css">
+  <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+    <div class="download-container">
+    <button id="downloadBtn">⬇ Download PDF</button>
+</div>
+
+  <main class="resume-container">
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="profile-picture">
+    <img id="profileImageDisplay" alt="Profile Photo">
+</div>
+
+        <section class="sidebar-section">
+            <h2>Contact</h2>
+
+            <p>
+<i class="fa-solid fa-envelope"></i>
+<span id="email"></span>
+</p>
+
+            <p>
+<i class="fa-solid fa-phone"></i>
+<span id="phone"></span>
+</p>
+            <p>
+<i class="fa-brands fa-linkedin"></i>
+<span id="linkedin"></span>
+</p>
+           <p>
+<i class="fa-brands fa-github"></i>
+<span id="github"></span>
+</p>
+            <p>
+<i class="fa-solid fa-globe"></i>
+<span id="portfolio"></span>
+</p>
+        </section>
+
+        <section class="sidebar-section">
+    <h2>Skills</h2>
+    <div id="technicalSkillsSection"></div>
+</section>
+
+<section class="sidebar-section">
+    <h2>Languages</h2>
+    <div id="languagesSection"></div>
+</section>
+
+<section class="sidebar-section">
+    <h2>Certifications</h2>
+    <div id="certificationsSection"></div>
+</section>
+
+    </aside>
+
+    <!-- RIGHT CONTENT -->
+    <div class="main-content">
+
+        <header class="resume-header">
+            <h1 id="fullName"></h1>
+            <h2 id="professionalTitle"></h2>
+        </header>
+
+        <section>
+            <h2>Professional Summary</h2>
+            <p id="summary"></p>
+        </section>
+
+        <section>
+            <h2>Education</h2>
+            <div id="educationSection"></div>
+        </section>
+
+        <section>
+            <h2>Work Experience</h2>
+            <div id="experienceSection"></div>
+        </section>
+
+        <section>
+            <h2>Projects</h2>
+            <div id="projectsSection"></div>
+        </section>
+
+    </div>
+
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script src="../js/resume.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Build Resume</title>
+  <link rel="stylesheet" href="../styling/builder.css">
+</head>
+<body>
+
+ 
+
+<div class="resume-builder">
+  
+    <h4>ResumeC<span>raft AI</span></h4>
+    <h5>Build your resume </h5>
+
+    <p class="P1" id="step-text">Step 1 of 5 </p>
+    <div class="progress-container">
+      <div class="progress-bar" id="progress-bar"></div>
+    </div>
+
+<!--step 1 -->
+
+<div class="form-container active" id="step1">
+    <form >
+      <h3>Personal Information</h3>
+      <p class="P1">Tell us about yourself</p>
+  
+<div class="upload-photo">
+
+          <label for="profileImage" class="photo-placeholder">
+
+    <img id="photoPreview">
+
+    <span id="uploadIcon">👤</span>
+
+    <p id="uploadText">Upload Photo</p>
+
+</label>
+
+    <input
+        type="file"
+        id="profileImage"
+        accept="image/*"
+        hidden>
+
+        <p id="photoMessage" class="photo-message"></p>
+
+</div>
+      <label> First Name</label>
+      <input type="text" id="firstName" placeholder="Enter your first name">
+      <label> Last Name</label>
+      <input type="text" id="lastName" placeholder="Enter your last name">
+      <label>Target Job Title</label>
+<input
+    type="text"
+    id="professionalTitle"
+    placeholder="e.g Frontend Developer">
+      <label> Email</label>
+      <input  type="email" id="email" placeholder="Enter your email address">
+      <label>Phone</label>
+      <input  type="tel" id="phone" placeholder="Enter your phone number" >
+      <label>Address</label>
+      <textarea id="address" placeholder="Enter your home address (optional)" ></textarea>
+
+      <p class="error-message" id="step1-error"></p>
+      <div class="button-container"> <button
+          class="next-btn" type="button">Next</button> 
+      </div>
+       </form>
+    </div>
+
+<!--step2 -->
+
+    <div class="form-container" id="step2">
+      
+
+
+    <h3>Education </h3>
+      <p class="P1">Tell us about your education </p>
+      <label>Institution</label>
+      <input type="text" id="institution" placeholder="Enter your school or university">
+      <label>Qualification</label>
+      <input type="text" id="qualification" placeholder="e.g Bachelor of Computer Information Systems">
+      <label>Field of Study (optional) </label>
+      <input  type="text" id="field" placeholder="e.g Computer Information Systems">
+      <label>Start Date</label>
+      <input  type="month" id="startDate" >
+      <label>End Date</label>
+      <input type="month" id="endDate"  >
+      
+      <div class="checkbox-container">
+        <input type="checkbox" id="currentlyStudying">
+        <label for="currentlyStudying"> I currently study here </label>
+      </div>
+
+      <label>GPA (optional)</label>
+      <input type="text" placeholder="optional" id="GPA">
+      <label>Description (optional) </label>
+      <textarea placeholder="Relevent coursework, awards, achievements..." id="description"></textarea>
+
+      <!--nextbtn-->
+      <p class="error-message" id="step2-error"></p>
+      <div class="button-container"> 
+           <button
+          class="back-btn" type="button">Back</button> 
+          <button
+          class="next-btn" type="button">Next</button>
+      </div>
+       </form>
+    </div>
+
+<!--step3-->
+
+    <div class="form-container" id="step3">
+      
+    
+
+    <h3>Work Experience </h3>
+      <p class="P1">Tell us about your work experience </p>
+      <label>Job Title</label>
+      <input type="text" id="jobTitle" placeholder="e.g cybersecurity analyst">
+      <label>Company Name</label>
+      <input type="text" id="companyName" placeholder="e.g OpenAI">
+      <label>Location</label>
+      <input  type="text" id="location" placeholder="e.g Harare, Zimbabwe">
+      <label>Start Date</label>
+      <input  type="date" id="workStartDate" >
+      <label>End Date</label>
+      <input type="date" id="workEndDate" >
+      
+      <div class="checkbox-container">
+        <input type="checkbox" id="currentlyWorking">
+        <label for="currentlyWorking">I currently work here</label>
+      </div>
+      <label> Job Description </label>
+      <textarea placeholder="Describe your responsibilites and achievements" id="jobDescription"></textarea>
+
+      <!--nextbtn-->
+      <p class="error-message" id="step3-error"></p>
+      <div class="button-container"> 
+         <button class="back-btn" type="button">Back</button>
+         <button
+          class="next-btn" type="button">Next</button>
+        </div>
+       </form>
+    </div>
+
+<!--step4-->
+
+<div class="form-container" id="step4">
+      
+
+    <h3>Skills & Certifications </h3>
+      <p class="P1">Show employers what you are good at</p>
+      <label>Technical skills</label>
+      <textarea id="technicalSkills" placeholder="e.g JavaScript, React, Python etc "></textarea>
+      <label>Soft Skills</label>
+      <textarea id="softSkills" placeholder="e.g communication, leadership, teamwork..."></textarea>
+      <label>Languages</label>
+      <input  type="text" id="languages" placeholder="e.g french, english">
+      <label>Certifications (optional)</label>
+      <textarea id="certifications" placeholder="e.g Google Cybersecurity Certificate"></textarea>
+
+      <!--nextbtn-->
+      <p class="error-message" id="step4-error"></p>
+      <div class="button-container">  
+          <button class="back-btn" type="button">Back</button>
+          <button
+          class="next-btn" type="button">Next</button>
+      </div>
+       </form>
+    </div>
+
+<!--step 5-->
+
+    <div class="form-container" id="step5">
+    
+    <form >
+      <h3>Projects & Links </h3>
+      <p class="P1">Add your projects and professional profiles </p>
+      <label>Project Name</label>
+      <input type="text" id="projectName" placeholder="e.g ResumeCraft AI">
+      <label>Project Description</label>
+      <textarea id="projectDescription" placeholder="briefly describe your project"></textarea>
+      <label>LinkedIn Profile</label>
+      <input  type="url" id="linkedin" placeholder="https://linkedin.com/in/yourname">
+      <label>GitHub Repository (optional)</label>
+      <input type="url" id="github">
+      <label>Portfolio Website (optional) </label>
+      <input  type="url" id="portfolio" placeholder="https://yourportfolio.com" >
+      <label>Professional Summary (optional)</label>
+      <textarea id="additionalInfo" placeholder="anything else you would like employers to know" ></textarea>
+      <!--AI button-->
+      <button
+    type="button"
+    id="generateSummaryBtn">
+    ✨ Generate Professional Summary </button>
+
+<!--generateBtn-->
+<p class="error-message" id="step5-error"></p>
+      <div class="button-container"><button class="back-btn" type="button">Back</button>
+         <button
+          class="generate-btn" type="button">Generate Resume </button> 
+          
+      </div>
+
+       </form>
+    </div>
+  </div>
+
+  <!--API key modal-->
+
+<div class="api-modal-overlay" id="apiModal">
+
+    <div class="api-modal">
+
+        <button
+            type="button"
+            class="close-modal"
+            id="closeApiModal">
+            &times;
+        </button>
+
+        <h2>🔑 AI Setup</h2>
+
+        <p>
+            Enter your Groq API key to use the AI
+            professional summary feature.
+        </p>
+
+        <input
+            type="password"
+            id="groqApiKeyInput"
+            placeholder="Paste your Groq API key">
+
+        <p class="api-key-note">
+            Your key will be saved only in this browser.
+        </p>
+
+        <button
+            type="button"
+            id="saveApiKeyBtn">
+            Save Key
+        </button>
+
+        <p
+            id="apiKeyError"
+            class="api-key-error">
+        </p>
+
+    </div>
+
+</div>
+<script src="../js/builder.js" defer></script>
+</body>
+</html>
