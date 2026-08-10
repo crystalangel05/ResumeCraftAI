@@ -19,8 +19,7 @@ ResumeCraft AI is an AI-powered resume builder that helps users create professio
 - AI API
 
 ## Live Demo
-
-[View ResumeCraft AI](https://crystalangelo5.github.io/ResumeCraftAI/)
+https://crystalangel05.github.io/ResumeCraftAI/
 
 ## Project Status
 
