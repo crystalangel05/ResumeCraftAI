@@ -1,10 +1,5 @@
 body {
-  background: linear-gradient( 
-    135deg, 
-  rgb (18, 22, 45),
-  rgb (34, 40, 80),
-  rgb (10, 12, 30)
-  );
+
   font-family:Arial, Helvetica, sans-serif;
   min-height: 100vh;
   background-image: url("../images/download (1).jpg");
