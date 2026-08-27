@@ -326,7 +326,7 @@ const response = await fetch("https://api.groq.com/openai/v1/chat/completions", 
 
     body: JSON.stringify({
 
-        model: "llama-3.1-8b-instant",
+        model: "openai/gpt-oss-20b",
 
         messages: [
 

@@ -58,7 +58,7 @@ nav { display: flex;
 }
 
 .nav-links a {
-  color:rgb(171, 188, 246);
+  color: rgb(87, 113, 169);
   font-size: 13px;
   transition: 0.1s;
   font-weight: bold;
